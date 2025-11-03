@@ -1,0 +1,78 @@
+.mobileCard {
+  background: white;
+  border-radius: 0.5rem;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e5e5;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-top: 20px;
+}
+
+.mobileCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.cardRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.cardRow:last-child {
+  border-bottom: none;
+  justify-content: center;
+  padding-top: 12px;
+}
+
+.cardLabel {
+  font-weight: 600;
+  color: #304358;
+  font-size: 14px;
+}
+
+.cardValue {
+  color: #333;
+  font-size: 14px;
+  text-align: right;
+}
+
+.button {
+  font-size: 13px;
+  color: rgb(255, 252, 252);
+  padding: 8px 16px;
+  border-radius: 0.4rem;
+  background-color: #304358;
+  border: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  min-width: 120px;
+}
+
+.button:hover {
+  background-color: #1d2b46;
+  transform: scale(1.05);
+}
+
+@media (max-width: 480px) {
+  .mobileCard {
+    padding: 12px;
+  }
+
+  .cardRow {
+    padding: 6px 0;
+  }
+
+  .cardLabel,
+  .cardValue {
+    font-size: 13px;
+  }
+
+  .button {
+    font-size: 12px;
+    padding: 6px 12px;
+    min-width: 110px;
+  }
+}

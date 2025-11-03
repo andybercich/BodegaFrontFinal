@@ -1,0 +1,208 @@
+.container {
+  background-color: #ffff;
+  min-width: 300px;
+  padding: 30px 15px;
+  height: auto;
+  border: 1px solid #d3d3d3;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5vh;
+  border-radius: 0.4rem;
+  box-shadow: 2px 2px 80px rgba(59, 59, 59, 0.25);
+}
+
+.containerTitle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.containerTitle h3 {
+  font-size: 1.3rem;
+  text-align: center;
+  margin: 0;
+}
+
+.closeButton {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #333;
+}
+
+.sectionFlags {
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  padding: 20px 5px;
+}
+
+.checkItem {
+  display: flex;
+  margin-left: 25px;
+  gap: 5px;
+}
+
+.checkItem input[type="checkbox"] {
+  width: 14px;
+}
+
+.checkItem label {
+  font-size: 18px;
+}
+
+.sectionPrice {
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  padding: 20px 5px;
+}
+
+.containerInputs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1vw;
+}
+
+.containerInputs input {
+  padding: 5px;
+  width: 100px;
+  outline: none;
+  border: #858585 1px solid;
+  border-radius: 0.3rem;
+}
+
+.buttonContainer button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: none;
+  color: #1b1b1b;
+  transition: color 0.3s ease;
+}
+
+.buttonContainer button:hover {
+  color: #424242;
+  cursor: pointer;
+}
+
+.sectionType {
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  padding: 20px 5px;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.mobileFilterButton {
+  display: none;
+}
+
+.mobileFilterButton button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background-color: #0f0f0f;
+  color: white;
+  border: none;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.mobileFilterButton button:hover {
+  background-color: #333;
+}
+
+.overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+@media (max-width: 1250px) and (min-width: 1111px) {
+  .container {
+    min-width: 300px;
+  }
+}
+
+@media (max-width: 1110px) {
+  .mobileFilterButton {
+    display: block;
+  }
+
+  .container {
+    position: fixed;
+    top: 0;
+    left: -200%;
+    height: 100vh;
+    width: 85%;
+    max-width: 300px;
+    z-index: 1000;
+    transition: left 0.3s ease;
+    border-radius: 0;
+    overflow-y: auto;
+  }
+
+  .mobileActive {
+    left: 0;
+  }
+
+  .closeButton {
+    display: block;
+  }
+
+  .overlay {
+    display: block;
+  }
+
+  .containerInputs {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .containerInputs input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: 90%;
+  }
+
+  .checkItem {
+    margin-left: 15px;
+  }
+
+  .checkItem label {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .container {
+    min-width: 300px;
+  }
+
+  .containerInputs input {
+    width: 230px;
+  }
+}

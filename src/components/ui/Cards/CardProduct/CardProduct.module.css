@@ -1,0 +1,224 @@
+.containerCard {
+  display: flex;
+  gap: 1.5rem;
+  border: 1px solid #d3d3d3;
+  border-radius: 12px;
+  padding: 8px 10px;
+  background-color: #ffffff;
+  max-width: 700px;
+  width: 700px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease;
+  position: relative;
+}
+
+.containerCard:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.containerImg {
+  height: 220px;
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.containerImg img {
+  height: 100%;
+  width: auto;
+  object-fit: cover;
+}
+
+.contentDescuento {
+  top: 0px;
+  left: 0px;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background-color: #a88e5a;
+  color: #ffffff;
+  font-size: 14px;
+  border-radius: 8px 8px 30px 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.agoted {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #d13328;
+  color: #ffffff;
+  padding: 5px 10px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  border-radius: 5px;
+  z-index: 10;
+  text-transform: uppercase;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.containerInfo {
+  display: flex;
+  width: 70%;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 5px;
+}
+
+.containerData {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.headerCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.price {
+  font-size: 0.85rem;
+  color: #a88e5a;
+}
+
+.prices {
+  font-size: 0.85rem;
+  display: flex;
+  gap: 0.5vw;
+}
+
+.priceLine {
+  color: #b60909;
+  text-decoration: line-through;
+}
+
+.priceDescuento {
+  color: #a88e5a;
+}
+
+.description {
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  width: 100%;
+  color: #272727;
+}
+
+.containerButtons {
+  display: flex;
+  gap: 2vw;
+  margin-top: 0.8rem;
+}
+
+.containerButtons span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.containerButtons span:hover {
+  color: #5a5a5a;
+}
+
+@media (max-width: 1250px) and (min-width: 1111px) {
+  .containerCard {
+    max-width: 650px;
+    width: 650px;
+  }
+}
+
+@media (max-width: 1110px) {
+  .containerCard {
+    flex-direction: column;
+    width: 90%;
+    max-width: 400px;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .containerImg {
+    width: 100%;
+    height: auto;
+  }
+
+  .containerImg img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .containerInfo {
+    width: 100%;
+    padding: 0;
+  }
+
+  .description {
+    display: none;
+  }
+
+  .containerButtons {
+    margin-top: 0.5rem;
+    gap: 1.5rem;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .containerCard {
+    flex-direction: column;
+    width: 90%;
+    max-width: 200px;
+    padding: 10px;
+    height: 280px;
+  }
+
+  .containerImg {
+    width: 100%;
+    height: auto;
+  }
+
+  .containerImg img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .containerInfo {
+    width: 100%;
+    padding: 5px 0;
+  }
+
+  .containerButtons svg {
+    width: 26px;
+    height: 26px;
+  }
+  .containerData {
+    gap: 0.3rem;
+  }
+
+  .description {
+    display: none;
+  }
+
+  .price {
+    font-size: 0.85rem;
+    color: #a88e5a;
+  }
+
+  .title {
+    font-size: 1rem;
+  }
+
+  .containerButtons {
+    margin-top: 0.5rem;
+    gap: 1.5rem;
+    justify-content: center;
+  }
+}

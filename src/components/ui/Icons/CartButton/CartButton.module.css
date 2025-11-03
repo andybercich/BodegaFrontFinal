@@ -1,0 +1,7 @@
+.icon {
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.icon check {
+  color: rgb(15, 192, 15);
+}

@@ -1,0 +1,296 @@
+.header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.contentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 36px;
+  height: 80px;
+}
+
+.header:not(.home) .contentHeader {
+  background-color: #0f0f0f;
+  color: white;
+}
+
+.header:not(.scrolled) .contentHeader {
+  background: transparent;
+  color: white;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header.home.scrolled .contentHeader {
+  background-color: #0f0f0f;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.containerLogo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  height: 100%;
+  margin-left: 150px;
+}
+
+.logo {
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.centerGroup {
+  display: flex;
+  align-items: center;
+  gap: 12vw;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 5vw;
+  padding: 0;
+  margin: 0;
+}
+
+.mainItem {
+  position: relative;
+  display: flex;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.mainItem span {
+  transition: color 0.3s ease;
+}
+
+.mainItem span:hover {
+  color: #a88e5a;
+}
+
+.mainItem:hover .subItem {
+  max-height: 400px;
+  opacity: 1;
+  padding: 6px 0;
+}
+
+.subItem {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 120px;
+  background-color: transparent;
+  list-style: none;
+  padding: 0;
+  transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.3s ease,
+    background-color 0.3s ease, margin-top 0.3s ease;
+}
+
+.header.scrolled .subItem {
+  background-color: #0f0f0f;
+  margin-top: 3px;
+  min-width: 120px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.subItem li {
+  padding: 4px 6px;
+  transition: color 0.3s ease;
+}
+
+.subItem li:hover {
+  color: #a88e5a;
+}
+
+.icons {
+  display: flex;
+  gap: 1.5vw;
+  align-items: center;
+  transition: color 0.3s ease;
+}
+
+.icons span {
+  transition: color 0.3s ease;
+}
+
+.icons span:hover {
+  cursor: pointer;
+  color: #a88e5a;
+}
+
+.welcomeText {
+  display: block;
+}
+
+.mobileMenu {
+  display: none;
+  align-items: center;
+  gap: 20px;
+}
+
+.hamburger {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 5px;
+  transition: color 0.3s ease;
+}
+
+.hamburger:hover {
+  color: #a88e5a;
+}
+
+.cartIcon {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.cartIcon:hover {
+  color: #a88e5a;
+  cursor: pointer;
+}
+
+.mobileNav {
+  position: fixed;
+  top: 80px;
+  right: -100%;
+  width: 300px;
+  height: calc(100vh - 80px);
+  background-color: #0f0f0f;
+  transition: right 0.3s ease;
+  z-index: 999;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.mobileNavOpen {
+  right: 0;
+}
+
+.mobileNavContent {
+  padding: 20px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.userInfo {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #333;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.mobileNavMenu {
+  flex: 1;
+}
+
+.mobileNavMenu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobileNavMenu li {
+  padding: 15px 0;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  border-bottom: 1px solid #333;
+}
+
+.mobileNavMenu li:hover {
+  color: #a88e5a;
+}
+
+.mobileNavMenu li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 1600px) {
+  .containerLogo {
+    margin-left: 60px;
+  }
+}
+
+@media (max-width: 1400px) {
+  .containerLogo {
+    margin-left: 0px;
+  }
+}
+
+@media (max-width: 1300px) {
+  .welcomeText {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .centerGroup {
+    gap: 8vw;
+  }
+
+  .list {
+    gap: 3vw;
+  }
+
+  .centerGroup {
+    display: none;
+  }
+
+  .mobileMenu {
+    display: flex;
+  }
+
+  .welcomeText {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .contentHeader {
+    padding: 0px 20px;
+  }
+
+  .containerLogo {
+    margin-left: 0;
+  }
+
+  .centerGroup {
+    display: none;
+  }
+
+  .mobileMenu {
+    display: flex;
+  }
+
+  .welcomeText {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .contentHeader {
+    padding: 0px 15px;
+  }
+
+  .mobileNav {
+    width: 100%;
+  }
+
+  .logo {
+    max-height: 60px;
+  }
+}

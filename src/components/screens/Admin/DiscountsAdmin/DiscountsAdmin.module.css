@@ -1,0 +1,127 @@
+.containerDiscounts {
+  display: flex;
+  flex-direction: column;
+  gap: 2vw;
+  width: 100%;
+}
+
+.header {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.header h2 {
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.contentTable {
+  width: 100%;
+}
+
+.contentButton {
+  text-align: right;
+  margin-right: 90px;
+}
+
+.addButton {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-bottom: 5px;
+}
+
+.addButton:hover {
+  background-color: #2980b9;
+}
+
+.table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.thead {
+  background-color: #1f1f1f;
+  color: #ffff;
+}
+
+.thead th {
+  padding: 12px 15px;
+  font-size: 14px;
+  border-bottom: 1px solid #979797;
+}
+
+.tbody td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #c7c7c7;
+  font-size: 14px;
+  text-align: center;
+}
+
+.tbody tr {
+  background-color: #eeeeee;
+  transition: background-color 0.2s ease;
+}
+
+.tbody tr:hover {
+  background-color: #e2e2e2;
+}
+
+.buttonEdit,
+.buttonDelete,
+.buttonActivate {
+  margin: 0 10px;
+  border: none;
+  cursor: pointer;
+  background-color: transparent;
+  transition: color 0.3s ease;
+}
+
+.buttonEdit {
+  color: #007bff;
+}
+
+.buttonEdit:hover {
+  color: #0056b3;
+}
+
+.buttonDelete {
+  color: #dc3545;
+}
+
+.buttonDelete:hover {
+  color: #bd2130;
+}
+
+.buttonActivo {
+  background-color: #01af49;
+  padding: 5px 10px;
+  color: white;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.buttonInactivo {
+  background-color: #ce1905;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.buttonActivate {
+  color: #08813a;
+}
+
+.buttonActivate:hover {
+  color: #066930;
+}

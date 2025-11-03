@@ -1,0 +1,173 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.modal {
+  background: #e6f0ff;
+  padding: 25px 30px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.title {
+  color: #003366;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.inputField {
+  width: 95%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #99c2ff;
+  font-size: 1rem;
+  height: 6rem;
+  outline: none;
+  transition: all 0.2s;
+  resize: vertical;
+}
+
+.inputField:focus {
+  border-color: #3366ff;
+  box-shadow: 0 0 8px rgba(51, 102, 255, 0.3);
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.closeButton {
+  background: #99c2ff;
+  color: #003366;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.closeButton:hover {
+  background: #80aaff;
+}
+
+.sendButton {
+  background: #3366ff;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.sendButton:hover {
+  background: #254eda;
+}
+
+@media (max-width: 768px) {
+  .modal {
+    padding: 20px;
+    width: 95%;
+    border-radius: 12px;
+  }
+
+  .title {
+    font-size: 1.3rem;
+  }
+
+  .inputField {
+    font-size: 0.95rem;
+    width: 95%;
+    height: 5.5rem;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .closeButton,
+  .sendButton {
+    flex: 1;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .modal {
+    padding: 16px;
+    border-radius: 10px;
+  }
+
+  .title {
+    font-size: 1.1rem;
+  }
+
+  .inputField {
+    font-size: 0.9rem;
+    width: 95%;
+    padding: 8px 10px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .closeButton,
+  .sendButton {
+    width: 100%;
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .modal {
+    padding: 12px;
+  }
+
+  .title {
+    font-size: 1rem;
+  }
+
+  .inputField {
+    height: 5rem;
+    font-size: 0.85rem;
+  }
+}

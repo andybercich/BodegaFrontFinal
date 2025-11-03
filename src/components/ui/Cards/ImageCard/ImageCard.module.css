@@ -1,0 +1,62 @@
+.cuadroImagen {
+  width: 130px;
+  height: 130px;
+  border: 3px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin: 0.5rem;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.cuadroImagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.imgNotFound {
+  border: #d32f2f 5px solid;
+}
+
+.imgNotFound img {
+  border-radius: 0px;
+}
+
+.imagenActions {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.buttonDelete,
+.buttonEdit,
+.buttonActivate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 4px;
+  top: 4px;
+  right: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.buttonDelete:hover,
+.buttonEdit:hover,
+.buttonActivate:hover {
+  background-color: rgba(26, 26, 26, 0.6);
+  color: #dadada;
+  cursor: pointer;
+}

@@ -1,0 +1,328 @@
+.mainDiv {
+  width: 90%;
+  height: 100%;
+  display: flex;
+  gap: 1rem;
+  padding: 0px 2rem;
+  border: 1px solid #d3d3d3;
+}
+
+.contentImg {
+  height: 100%;
+  width: 25%;
+  margin-left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageProduct {
+  width: 70%;
+  height: 95%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.contentInformation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 75%;
+}
+
+.quantityContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.contentPrice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5vh;
+}
+
+.contentPrice span {
+  color: #00a732;
+  font-size: 0.9rem;
+}
+
+.quantityContainer button {
+  border: 1px solid #ccc;
+  color: rgba(0, 0, 0, 0.52);
+  width: 2rem;
+  height: 2rem;
+  background-color: transparent;
+  transition: 300ms;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quantityContainer button:hover {
+  color: rgb(0, 0, 0);
+  border-color: #000;
+}
+
+.quantityContainer p {
+  margin: 0;
+  font-weight: bold;
+  min-width: 20px;
+  text-align: center;
+}
+
+@media (max-width: 1200px) {
+  .mainDiv {
+    height: 16vh;
+    grid-template-columns: 0.5fr 0.8fr 0.8fr 0.5fr 0.5fr;
+    gap: 0.8rem;
+    padding: 0.4rem;
+  }
+
+  .contentImg {
+    width: 10vw;
+    margin-left: 0.2rem;
+  }
+
+  .quantityContainer {
+    gap: 0.5rem;
+  }
+
+  .mainDiv h3 {
+    font-size: 0.8rem;
+  }
+
+  .quantityContainer button {
+    width: 1.5rem;
+    height: 1.5rem;
+    font-size: 1rem;
+  }
+
+  .contentPrice p {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .mainDiv {
+    height: 16vh;
+    grid-template-columns: 0.8fr 1fr 1fr 0.8fr 0.5fr;
+    gap: 0.8rem;
+    padding: 0.4rem;
+  }
+
+  .contentImg {
+    width: 12vw;
+    margin-left: 0.5rem;
+  }
+
+  .imageProduct {
+    height: 75%;
+  }
+
+  .quantityContainer {
+    gap: 0.8rem;
+  }
+
+  .quantityContainer button {
+    width: 1.8rem;
+    height: 1.8rem;
+    font-size: 1.1rem;
+  }
+
+  .mainDiv h3 {
+    font-size: 1rem;
+  }
+
+  .contentPrice p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .mainDiv {
+    height: 14vh;
+    grid-template-columns: 0.7fr 1.2fr 1fr 0.8fr 0.4fr;
+    gap: 0.6rem;
+    width: 95%;
+  }
+
+  .contentImg {
+    width: 14vw;
+    margin-left: 0.3rem;
+  }
+
+  .imageProduct {
+    height: 70%;
+  }
+
+  .quantityContainer {
+    gap: 0.6rem;
+  }
+
+  .quantityContainer button {
+    width: 1.6rem;
+    height: 1.6rem;
+    font-size: 1rem;
+  }
+
+  .mainDiv h3 {
+    font-size: 0.9rem;
+    line-height: 1.2;
+  }
+
+  .contentPrice {
+    gap: 0.2vh;
+  }
+
+  .contentPrice span {
+    font-size: 0.8rem;
+  }
+
+  .contentPrice p {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .mainDiv {
+    height: 12vh;
+    grid-template-columns: 0.6fr 1.3fr 0.8fr 0.7fr 0.3fr;
+    gap: 0.4rem;
+    padding: 0.3rem;
+  }
+
+  .contentImg {
+    width: 16vw;
+    margin-left: 0.2rem;
+  }
+
+  .imageProduct {
+    height: 65%;
+  }
+
+  .quantityContainer {
+    gap: 0.4rem;
+  }
+
+  .quantityContainer p {
+    font-size: 0.8rem;
+  }
+
+  .quantityContainer button {
+    width: 1.4rem;
+    height: 1.4rem;
+    font-size: 0.8em;
+  }
+
+  .mainDiv h3 {
+    font-size: 0.8rem;
+    line-height: 1.1;
+  }
+
+  .contentPrice span {
+    font-size: 0.75rem;
+  }
+
+  .contentPrice p {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .mainDiv {
+    height: 11vh;
+    grid-template-columns: 0.5fr 1.5fr 0.7fr 0.6fr 0.3fr;
+    gap: 0.3rem;
+    padding: 0.2rem;
+  }
+
+  .contentImg {
+    width: 18vw;
+    margin-left: 0.1rem;
+  }
+
+  .imageProduct {
+    height: 60%;
+  }
+
+  .quantityContainer {
+    gap: 0.3rem;
+  }
+
+  .quantityContainer button {
+    width: 1.2rem;
+    height: 1.2rem;
+    font-size: 0.8rem;
+  }
+
+  .mainDiv h3 {
+    font-size: 0.75rem;
+    line-height: 1;
+  }
+
+  .contentPrice span {
+    font-size: 0.7rem;
+  }
+
+  .contentPrice p {
+    font-size: 0.75rem;
+  }
+
+  .quantityContainer p {
+    font-size: 0.8rem;
+    min-width: 15px;
+  }
+}
+
+@media (min-width: 1499px) {
+  .mainDiv {
+    height: 18vh;
+  }
+}
+
+@media (max-width: 1498px) {
+  .mainDiv {
+    height: 16vh;
+  }
+}
+
+@media (max-width: 380px) and (orientation: portrait) {
+  .mainDiv {
+    height: 10vh;
+    grid-template-columns: 0.4fr 1.6fr 0.6fr 0.5fr 0.2fr;
+  }
+
+  .contentImg {
+    width: 20vw;
+  }
+
+  .imageProduct {
+    height: 55%;
+  }
+
+  .quantityContainer button {
+    width: 1.1rem;
+    height: 1.1rem;
+  }
+
+  .mainDiv h3 {
+    font-size: 0.6rem;
+  }
+
+  .quantityContainer button {
+    width: 1rem;
+    height: 1rem;
+    font-size: 0.8rem;
+  }
+
+  .contentPrice p {
+    font-size: 0.6rem;
+  }
+}

@@ -1,0 +1,22 @@
+.sharePost {
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8vw;
+}
+
+.contentIcons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8vw;
+}
+
+.icon {
+  transition: color 0.3s ease;
+}
+
+.icon:hover {
+  cursor: pointer;
+  color: #3d3d3d;
+}

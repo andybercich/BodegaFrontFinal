@@ -1,0 +1,17 @@
+.delete {
+  color: rgba(5, 5, 5, 0.46);
+  transition: 450ms;
+  font-size: 1.5rem;
+  border-radius: 8px;
+}
+
+.delete:hover {
+  color: rgb(255, 0, 0);
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .delete {
+    font-size: 1.2rem;
+  }
+}

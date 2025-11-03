@@ -1,0 +1,180 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 80px;
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.containerInput {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+}
+
+.containerButton {
+  height: 5rem;
+}
+
+.input {
+  display: flex;
+  align-items: center;
+  width: 400px;
+  height: 50px;
+  padding: 10px 12px;
+  border: 1px solid #acacac;
+  margin: 5px;
+  border-radius: 0.4rem;
+  font-size: 15px;
+  outline: none;
+  transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+.input input {
+  height: 100%;
+  width: 100%;
+  background: transparent;
+  outline: none;
+  padding: 0px 10px;
+  border: none;
+  color: #000000;
+  font-size: 1rem;
+}
+
+.input input::placeholder {
+  color: #383838;
+}
+
+.input span {
+  cursor: pointer;
+}
+
+.input svg {
+  padding: 0px 10px;
+  height: 100%;
+}
+
+.input:hover {
+  border-color: #3c46ff;
+  transform: translateY(-2px);
+  box-shadow: 5px 2px 5px rgba(60, 70, 255, 0.5);
+}
+
+.button {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 20px;
+  width: 180px;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  color: white;
+  background-color: #2a2a2a;
+  transition: background-color 0.3s ease, transform 0.3s, box-shadow 0.3s,
+    color 0.1s;
+}
+
+.button:hover {
+  background-color: #ffffff;
+  color: #000000c1;
+  border: 2px solid #000000c1;
+  transform: translateY(-2px);
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.text {
+  font-size: 0.9rem;
+}
+
+.text strong {
+  text-decoration: underline;
+}
+
+.text strong:hover {
+  cursor: pointer;
+  color: #363636;
+}
+
+@media (max-width: 768px) {
+  .form {
+    padding: 20px;
+  }
+
+  .container {
+    min-height: 80vh;
+  }
+
+  .input {
+    width: 80%;
+    height: 45px;
+    font-size: 0.9rem;
+  }
+
+  .input input {
+    font-size: 0.9rem;
+  }
+
+  .button {
+    padding: 10px 20px;
+    width: 100%;
+    font-size: 0.85rem;
+  }
+
+  .containerButton {
+    height: auto;
+  }
+
+  .formContainer {
+    padding: 10px;
+  }
+
+  .title {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .text {
+    font-size: 0.8rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .input {
+    width: 90%;
+    height: 40px;
+  }
+
+  .input input {
+    font-size: 0.85rem;
+  }
+
+  .form {
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 1.2rem;
+  }
+}

@@ -1,0 +1,246 @@
+.mainContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.containerBody {
+  background-color: #fff;
+  height: 80vh;
+  width: 60vw;
+  max-width: 1200px;
+  overflow-y: auto;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+.containerHeader {
+  position: relative;
+  border-bottom: #dfdfdf 1px solid;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.containerHeader h2 {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.containerHeader span {
+  position: absolute;
+  right: 0;
+  background-color: #000;
+  color: #fff;
+  height: 100%;
+  width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.containerHeader span:hover {
+  background-color: #222;
+}
+
+.body {
+  flex: 1;
+  padding: 10px;
+}
+
+.table {
+  height: 100%;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 15px;
+  vertical-align: top;
+  text-align: left;
+}
+
+.deleteButton {
+  font-size: 20px;
+}
+
+.deleteButton span {
+  transition: color 0.3s ease;
+}
+
+.deleteButton span:hover {
+  color: #4d4d4d;
+  cursor: pointer;
+}
+
+.table td {
+  text-align: center;
+}
+
+.table th {
+  background-color: #f9f9f9;
+  font-weight: bold;
+  width: 150px;
+  font-size: 0.95rem;
+}
+
+.center {
+  text-align: center;
+}
+
+.imagenContainer {
+  text-align: center;
+}
+
+.imagenContainer img {
+  max-height: 180px;
+  margin-bottom: 10px;
+  max-width: 200px;
+}
+
+.onSale {
+  color: red;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.viewProduct {
+  color: #007bff;
+  text-decoration: underline;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.viewProduct:hover {
+  color: #0d59aa;
+  cursor: pointer;
+}
+
+.productName {
+  font-size: 0.9rem;
+}
+
+.productDescripcion {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 1300px) {
+  .containerBody {
+    width: 90vw;
+  }
+}
+
+@media (max-width: 1024px) {
+  .containerBody {
+    width: 80vw;
+  }
+
+  .table {
+    min-width: 500px;
+  }
+
+  .containerHeader h2 {
+    font-size: 1.3rem;
+  }
+
+  .table th,
+  .table td {
+    font-size: 0.8rem;
+    padding: 8px;
+  }
+
+  .imagenContainer img {
+    max-height: 120px;
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .containerBody {
+    width: 85vw;
+  }
+
+  .containerHeader h2 {
+    font-size: 1.1rem;
+  }
+
+  .table {
+    min-width: 400px;
+  }
+
+  .table th,
+  .table td {
+    font-size: 0.75rem;
+    padding: 6px;
+  }
+
+  .imagenContainer img {
+    max-height: 100px;
+    max-width: 100px;
+  }
+
+  .onSale,
+  .viewProduct {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 540px) {
+  .containerBody {
+    width: 85vw;
+    height: 70vh;
+  }
+
+  .table {
+    min-width: 300px;
+  }
+
+  .containerHeader h2 {
+    font-size: 1rem;
+  }
+
+  .imagenContainer img {
+    max-height: 80px;
+    max-width: 80px;
+  }
+
+  .onSale,
+  .viewProduct {
+    font-size: 0.65rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .table {
+    min-width: 300px;
+  }
+
+  .containerHeader h2 {
+    font-size: 1rem;
+  }
+
+  .imagenContainer img {
+    max-height: 80px;
+    max-width: 80px;
+  }
+
+  .onSale,
+  .viewProduct {
+    font-size: 0.65rem;
+  }
+}

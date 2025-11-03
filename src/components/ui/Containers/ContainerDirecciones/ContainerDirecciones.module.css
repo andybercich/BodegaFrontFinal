@@ -1,0 +1,110 @@
+.containerDirections {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 5px;
+  justify-content: center;
+  width: 100%;
+  height: 30vh;
+  text-align: center;
+}
+
+.containerDirections h4 {
+  margin-left: -15px;
+  font-size: 1.1rem;
+  text-align: center;
+  color: #333;
+}
+
+.direction {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-content: center;
+  width: 75%;
+  margin-top: 25px;
+  gap: 10px;
+  height: 55%;
+  overflow-y: auto;
+  scrollbar-gutter: stable both-edges;
+  padding: 10px;
+}
+
+.divDirection {
+  display: flex;
+  justify-content: center;
+  border: 1px solid black;
+  border-radius: 8px;
+  text-align: center;
+  align-items: center;
+  width: 85%;
+  height: 3rem;
+  transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+.divDirection:hover {
+  cursor: pointer;
+  border-color: #3c46ff;
+  transform: translateY(-2px);
+  box-shadow: 5px 2px 5px rgba(60, 70, 255, 0.5);
+}
+
+@media (max-width: 1300px) {
+  .divDirection p {
+    font-size: 0.9rem;
+  }
+
+  .direction {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 75%;
+    margin-top: 25px;
+    gap: 10px;
+    height: 55%;
+    overflow-y: auto;
+    scrollbar-gutter: stable both-edges;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 900px) {
+  .divDirection p {
+    font-size: 0.8rem;
+  }
+
+  .direction {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 75%;
+    margin-top: 25px;
+    gap: 10px;
+    height: 55%;
+    overflow-y: auto;
+    scrollbar-gutter: stable both-edges;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 400px) {
+  .divDirection p {
+    font-size: 0.6rem;
+  }
+
+  .direction {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 75%;
+    margin-top: 25px;
+    gap: 10px;
+    height: 55%;
+    overflow-y: auto;
+    scrollbar-gutter: stable both-edges;
+    padding: 10px;
+  }
+}

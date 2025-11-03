@@ -1,0 +1,208 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.modal {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 320px;
+  max-width: 100%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.iconContainer {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.icon {
+  font-size: 3rem;
+  color: #4a90e2;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.input {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-top: 5px;
+  transition: border 0.2s;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.input:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+  min-width: 80px;
+}
+
+.cancel {
+  background: #ddd;
+}
+
+.cancel:hover {
+  background: #bbb;
+}
+
+.accept {
+  background: #4a90e2;
+  color: white;
+}
+
+.accept:hover {
+  background: #357ab8;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .overlay {
+    padding: 15px;
+    padding-top: 50px;
+  }
+
+  .modal {
+    width: 100%;
+    max-width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+  }
+
+  .icon {
+    font-size: 2.5rem;
+  }
+
+  .title {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+  }
+
+  .label {
+    font-size: 0.85rem;
+  }
+
+  .input {
+    padding: 7px;
+    font-size: 0.9rem;
+  }
+
+  .buttons {
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .button {
+    padding: 7px 12px;
+    font-size: 0.85rem;
+    min-width: 70px;
+    flex: 1;
+  }
+}
+
+@media (max-width: 400px) {
+  .overlay {
+    padding: 10px;
+    padding-top: 40px;
+  }
+
+  .modal {
+    padding: 12px;
+    border-radius: 6px;
+    gap: 8px;
+  }
+
+  .icon {
+    font-size: 2rem;
+  }
+
+  .title {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+
+  .label {
+    font-size: 0.8rem;
+  }
+
+  .input {
+    padding: 6px;
+    font-size: 0.85rem;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .button {
+    width: 100%;
+    padding: 8px;
+  }
+}
+
+@media (max-width: 600px) {
+  .overlay {
+    overflow-x: hidden;
+  }
+
+  .modal {
+    margin: 0 auto;
+  }
+}

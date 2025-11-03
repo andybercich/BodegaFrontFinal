@@ -1,0 +1,206 @@
+.containerOrders {
+  display: flex;
+  flex-direction: column;
+  gap: 2vw;
+  width: 100%;
+}
+
+.header {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 10px;
+}
+
+.header h2 {
+  font-size: 1.4rem;
+  color: #333;
+}
+
+.contentTable {
+  width: 100%;
+}
+
+.contentInput {
+  display: flex;
+  flex-direction: column;
+  margin-left: 95px;
+  margin-bottom: 10px;
+}
+
+.contentInput h4 {
+  margin-left: 5px;
+  font-weight: 100;
+}
+
+.containerInputs {
+  display: flex;
+  gap: 10px;
+}
+
+.formInput,
+.formSelectFilter {
+  margin-top: 0.1rem;
+  height: 4vh;
+  padding: 0.1rem 0.5rem;
+  font-size: 0.85rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border-color 0.2s;
+  width: 11vw;
+  box-sizing: border-box;
+}
+
+.formInput:focus,
+.formSelectFilter:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.setFilter,
+.buttonClear {
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.setFilter {
+  background-color: #3498db;
+}
+
+.setFilter:hover {
+  background-color: #2980b9;
+}
+.buttonClear {
+  background-color: #e74c3c;
+}
+
+.buttonClear:hover {
+  background-color: #c0392b;
+}
+
+.formInputLabel {
+  padding: 0px;
+  position: relative;
+}
+
+.label {
+  position: absolute;
+  top: -19px;
+  left: 3px;
+}
+
+.contentButton {
+  text-align: right;
+  margin-right: 90px;
+}
+
+.addButton {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-bottom: 5px;
+}
+
+.addButton:hover {
+  background-color: #2980b9;
+}
+
+.table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.thead {
+  background-color: #1f1f1f;
+  color: #ffff;
+}
+
+.thead th {
+  padding: 12px 15px;
+  font-size: 14px;
+  border-bottom: 1px solid #979797;
+}
+
+.tbody td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #c7c7c7;
+  font-size: 14px;
+  text-align: center;
+}
+
+.tbody tr {
+  background-color: #eeeeee;
+  transition: background-color 0.2s ease;
+}
+
+.tbody tr:hover {
+  background-color: #e2e2e2;
+}
+
+.formSelect {
+  width: 10vw;
+  margin-top: 0.4rem;
+  padding: 0.4rem 0.3rem;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+
+.formSelect:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.selectOptions {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+}
+
+.buttonEdit {
+  color: #007bff;
+  margin: 0 10px;
+  border: none;
+  cursor: pointer;
+  background-color: transparent;
+  transition: color 0.3s ease;
+}
+
+.buttonEdit:hover {
+  color: #0056b3;
+}
+
+.NotionColors {
+  margin-left: 90px;
+}
+
+.tittleEstados {
+  font-size: 1.1rem;
+}
+
+.textoEstados {
+  display: flex;
+  align-items: center;
+  font-size: 0.8rem;
+}
+
+.textoEstados span {
+  display: inline-block;
+  width: 1vw;
+  height: 2vh;
+  margin-right: 0.5rem;
+  margin-top: 0.2rem;
+  border-radius: 50%;
+}

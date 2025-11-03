@@ -1,0 +1,272 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 80px 0;
+}
+
+.containerTittle {
+  padding: 10px;
+}
+
+.tittle {
+  font-size: 1.5rem;
+  margin: 15px 0px;
+}
+
+.containerData {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.containerData p {
+  margin-left: 10px;
+  align-items: center;
+}
+
+.containerTittleData {
+  margin-bottom: 15px;
+  margin-left: 8px;
+}
+
+.tittleData {
+  font-size: 1.2rem;
+}
+
+.containerButton {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.saveButton {
+  background-color: #28a745;
+  color: white;
+  height: 2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 250px;
+}
+
+.saveButton:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+  box-shadow: 5px 2px 5px rgba(0, 0, 0, 0.405);
+}
+
+.saveButton:active {
+  background-color: #1e7e34;
+  transform: scale(0.98);
+}
+
+.containerPedidos {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4vh;
+  margin-top: 30px;
+}
+
+.tittlePedidos {
+  font-size: 1.2rem;
+}
+
+.containerItems {
+  width: 80%;
+}
+
+.table {
+  width: 100%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  text-align: center;
+  box-shadow: 2px 2px 10px rgba(59, 59, 59, 0.15);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.table th {
+  color: white;
+  padding: 12px 14px;
+}
+
+.table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.table thead {
+  background-color: #304358;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table thead tr {
+  font-size: 14px;
+  color: rgb(0, 0, 0);
+}
+
+.table tbody {
+  font-size: 14px;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f1f1;
+  transition: background 0.2s ease;
+}
+
+.button {
+  font-size: 13px;
+  color: rgb(255, 252, 252);
+  padding: 5px 10px;
+  border-radius: 0.4rem;
+  background-color: #304358;
+  border: none;
+  transition: all 0.3s ease;
+  pointer-events: auto;
+}
+
+.button:hover {
+  cursor: pointer;
+  background-color: #1d2b46;
+}
+
+.pagination {
+  margin-top: 20px;
+}
+
+.mobileCards {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-right: 90px;
+  gap: 15px;
+  width: 97%;
+}
+
+.noCompras {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 60px 10px;
+  }
+
+  .containerTittle {
+    margin-top: 30px;
+  }
+
+  .containerItems {
+    width: 95%;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .tittle,
+  .tittleData,
+  .tittlePedidos {
+    font-size: 1.1rem;
+  }
+
+  .saveButton {
+    max-width: 200px;
+  }
+}
+
+@media (max-width: 800px) {
+  .table {
+    display: none;
+  }
+
+  .mobileCards {
+    display: block;
+  }
+
+  .containerItems {
+    width: 100%;
+  }
+
+  .containerPedidos {
+    width: 100%;
+    padding: 10px 5px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 40px 10px;
+  }
+
+  .containerTittle {
+    margin-top: 30px;
+  }
+
+  .containerData {
+    align-items: flex-start;
+    padding: 0;
+  }
+
+  .containerData p {
+    margin-left: 0;
+    font-size: 14px;
+  }
+
+  .containerPedidos {
+    gap: 2vh;
+    margin-top: 20px;
+  }
+
+  .saveButton {
+    width: 90%;
+    height: 2.2rem;
+  }
+
+  .tittle {
+    text-align: center;
+  }
+
+  .tittleData,
+  .tittlePedidos {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .tittle {
+    font-size: 1.2rem;
+  }
+
+  .containerData p {
+    font-size: 13px;
+  }
+
+  .saveButton {
+    font-size: 13px;
+  }
+
+  .button {
+    font-size: 11px;
+    padding: 3px 6px;
+  }
+}

@@ -1,0 +1,156 @@
+.footer {
+  padding: 30px 30px;
+  background-color: #0f0f0f;
+}
+
+.footerContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3vh;
+  width: 100%;
+}
+
+.containerData {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+
+.containerLinks {
+  display: flex;
+  gap: 3vw;
+}
+
+.text {
+  color: #e4e4e4;
+  font-size: 0.8rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.text:hover {
+  color: #a88e5a;
+}
+
+.contentLogo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 350px;
+  color: white;
+}
+
+.contentLogo img {
+  width: 200px;
+  height: 200px;
+}
+
+.contentIcons {
+  display: flex;
+  gap: 1vw;
+  color: #e4e4e4;
+}
+
+.icon {
+  color: #e4e4e4;
+  transition: color 0.3s ease;
+}
+
+.icon:hover {
+  cursor: pointer;
+  color: #a88e5a;
+}
+
+.containerMsj {
+  width: 100%;
+  text-align: center;
+}
+
+.containerMsj p {
+  color: #ffff;
+  font-size: 0.7rem;
+}
+
+@media (max-width: 1600px) {
+  .footer {
+    padding: 30px 0px;
+  }
+
+  .contentLogo {
+    margin-right: 90px;
+  }
+}
+
+@media (max-width: 1350px) {
+  .contentLogo {
+    margin-right: 60px;
+  }
+}
+
+@media (max-width: 1150px) {
+  .containerData {
+    flex-direction: column;
+    gap: 2vh;
+    align-items: center;
+    justify-content: center;
+  }
+  .containerLinks {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 1vh;
+  }
+
+  .contentLogo {
+    margin-right: 0;
+    margin-bottom: 1vh;
+  }
+
+  .contentLogo img {
+    width: 150px;
+    height: auto;
+  }
+
+  .contentIcons {
+    gap: 10px;
+    margin-bottom: 1vh;
+  }
+}
+
+@media (max-width: 576px) {
+  .text {
+    font-size: 0.7rem;
+  }
+
+  .contentLogo img {
+    width: 120px;
+  }
+
+  .contentIcons {
+    gap: 8px;
+  }
+
+  .containerMsj p {
+    font-size: 0.6rem;
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 1070px) and (min-width: 901px) {
+  .contentIcons {
+    gap: 0.5vw;
+  }
+
+  .icon:nth-child(3) {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+  }
+
+  .contentLogo img {
+    width: 180px;
+  }
+}
